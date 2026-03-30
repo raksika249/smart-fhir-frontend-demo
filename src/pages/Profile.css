@@ -1,0 +1,63 @@
+.profile-container {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+/* LEFT CARD */
+.profile-card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  width: 250px;
+  text-align: center;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.profile-card h2 {
+  margin-top: 10px;
+}
+
+.role {
+  color: #666;
+  font-size: 14px;
+}
+
+/* RIGHT SIDE */
+.details {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* CARDS */
+.detail-card {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+  transition: 0.3s;
+}
+
+.detail-card h4 {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.detail-card p {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* FULL WIDTH CARD */
+.detail-card.full {
+  grid-column: span 2;
+}

@@ -1,0 +1,207 @@
+.container {
+  display: flex;
+  min-height: 100vh;   /* FIX */
+}
+
+.left {
+  flex: 1;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #ffffff;
+}
+
+.left h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #111;
+}
+
+.left p {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+  max-width: 400px;
+}
+
+.right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f9fafb;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #f5f7fb;
+  overflow-x: hidden; /* important */
+}
+
+.container {
+  display: flex;
+  min-height: 100vh; /* change from height */
+}
+
+
+/* LOGIN BOX */
+.login-box {
+  background: white;
+  padding: 40px;
+  width: 340px;
+  border-radius: 16px;
+
+  box-shadow: 
+    0 10px 25px rgba(0, 0, 0, 0.08),
+    0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #111;
+}
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  margin-bottom: 15px;
+
+  border-radius: 8px;
+  border: 1px solid #ddd;
+
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.login-box input:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+/* SMALL TEXT */
+.small-text {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #888;
+  text-align: right;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* dancing effect */
+.icon {
+  font-size: 38px;
+  display: inline-block;
+  animation: float 2s infinite ease-in-out;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0px); }
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left {
+    padding: 40px 20px;
+    text-align: center;
+    align-items: center;
+  }
+
+  .right {
+    padding: 20px;
+  }
+
+  .login-box {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+.login-box {
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* LEFT SIDE */
+.fade-left {
+  animation: slideLeft 0.8s ease forwards;
+}
+
+/* RIGHT SIDE */
+.fade-right {
+  animation: slideRight 0.8s ease forwards;
+}
+
+/* LOGIN BOX */
+.fade-up {
+  animation: fadeUp 0.8s ease forwards;
+}
+
+/* KEYFRAMES */
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-left {
+  animation-delay: 0.2s;
+}
+
+.fade-right {
+  animation-delay: 0.4s;
+}
+
+.fade-up {
+  animation-delay: 0.6s;
+}
